@@ -1,0 +1,15 @@
+/home/supreme/Desktop/dot-net/BankApp/bin/Debug/net10.0/BankApp
+/home/supreme/Desktop/dot-net/BankApp/bin/Debug/net10.0/BankApp.deps.json
+/home/supreme/Desktop/dot-net/BankApp/bin/Debug/net10.0/BankApp.runtimeconfig.json
+/home/supreme/Desktop/dot-net/BankApp/bin/Debug/net10.0/BankApp.dll
+/home/supreme/Desktop/dot-net/BankApp/bin/Debug/net10.0/BankApp.pdb
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.AssemblyInfoInputs.cache
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.AssemblyInfo.cs
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.csproj.CoreCompileInputs.cache
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.sourcelink.json
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.dll
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/refint/BankApp.dll
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.pdb
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/BankApp.genruntimeconfig.cache
+/home/supreme/Desktop/dot-net/BankApp/obj/Debug/net10.0/ref/BankApp.dll
